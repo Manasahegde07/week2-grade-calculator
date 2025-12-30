@@ -1,0 +1,25 @@
+==================================================
+      STUDENT GRADE CALCULATOR
+==================================================
+Enter number of students:
+--- Student 1 ---
+Student name: Math: Science: English:
+--- Student 2 ---
+Student name: Math: Science: English:
+==================================================
+            RESULTS SUMMARY
+==================================================
+Name                 |   Avg | Grade | Comment
+-----------------------------------------------------------------
+John Smith           |  88.3 |   B   | Very Good! You're doing well.
+Sarah Johnson        |  81.3 |   B   | Very Good! You're doing well.
+
+==================================================
+          CLASS STATISTICS
+==================================================
+Total Students : 2
+Class Average  : 84.8
+Highest Avg    : 88.3
+Lowest Avg     : 81.3
+
+Thank you for using the Grade Calculator!
